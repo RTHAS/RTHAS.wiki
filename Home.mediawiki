@@ -214,7 +214,7 @@ The patch consists of work from mesa archives and some minor tweaks
 * https://patchwork.freedesktop.org/series/28101/ (patch 3-8. 1&2 is already in mesa git)
 * http://lists.llvm.org/pipermail/libclc-dev/2017-September/002482.html
 * http://lists.llvm.org/pipermail/libclc-dev/2017-September/002483.html
-* [Make atomic calls volatile](files/libclc_atomic_volatile.patch "Make atomic calls volatile")
+* Make atomic calls volatile [[File:files/libclc_atomic_volatile.patch]]
 
 Force image support on (brutal way)
 <pre>
